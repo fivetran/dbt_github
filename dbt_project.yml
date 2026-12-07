@@ -1,6 +1,6 @@
 config-version: 2
 name: 'github'
-version: '1.6.0'
+version: '1.7.0'
 require-dbt-version: [">=1.10.0", "<3.0.0"]
 models:
   github:
@@ -12,7 +12,7 @@ models:
       +schema: github_source
       +materialized: table
       tmp:
-        +materialized: view
+        +materialized: "{{ 'table' if target.type == 'lakecompute' else 'view' }}"
 vars:
   github:
     issue_assignee: "{{ source('github', 'issue_assignee') }}"
