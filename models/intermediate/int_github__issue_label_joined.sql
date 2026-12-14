@@ -1,4 +1,4 @@
-{{ config(enabled=(var('github__using_issue_label', True) and var('github__using_label', True))) }}
+{{ config(enabled=var('github__run_non_context_models', true) and (var('github__using_issue_label', True) and var('github__using_label', True))) }}
 
 with issue_label as (
 

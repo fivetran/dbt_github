@@ -1,3 +1,5 @@
+{{ config(enabled=var('github__run_non_context_models', true)) }}
+
 with daily_metrics as (
     select *
     from {{ ref('github__daily_metrics') }}

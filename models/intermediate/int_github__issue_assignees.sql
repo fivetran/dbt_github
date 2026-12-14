@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__using_issue_assignee', True)) }}
+{{ config(enabled=var('github__run_non_context_models', true) and var('github__using_issue_assignee', True)) }}
 
 with issue_assignee as (
     select *

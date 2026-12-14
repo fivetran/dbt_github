@@ -1,3 +1,5 @@
+{{ config(enabled=var('github__run_non_context_models', true)) }}
+
 with issue as (
     select *
     from {{ ref('stg_github__issue') }}

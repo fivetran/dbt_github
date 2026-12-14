@@ -1,3 +1,5 @@
+{{ config(enabled=var('github__run_non_context_models', true)) }}
+
 with pull_request_review as (
 
     select *

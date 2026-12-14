@@ -1,3 +1,5 @@
+{{ config(enabled=var('github__run_non_context_models', true)) }}
+
 {{
     fivetran_utils.union_connections(
         connection_dictionary='github_sources',

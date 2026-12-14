@@ -1,5 +1,5 @@
 --To disable this model, set the github__using_issue_label_history variable within your dbt_project.yml file to False.
-{{ config(enabled=var('github__using_issue_label_history', True)) }}
+{{ config(enabled=var('github__run_non_context_models', true) and var('github__using_issue_label_history', True)) }}
 
 with issue_label_history as (
 

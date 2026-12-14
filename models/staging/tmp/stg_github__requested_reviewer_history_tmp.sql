@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__using_requested_reviewer_history', True)) }}
+{{ config(enabled=var('github__run_non_context_models', true) and var('github__using_requested_reviewer_history', True)) }}
 
 {{
     fivetran_utils.union_connections(
