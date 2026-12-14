@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__using_issue_label', True)) }}
+{{ config(enabled=var('ctxt__using_github', true) and var('github__using_issue_label', True)) }}
 
 with issue_label as (
 

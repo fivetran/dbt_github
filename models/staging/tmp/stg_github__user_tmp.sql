@@ -1,3 +1,5 @@
+{{ config(enabled=var('ctxt__using_github', true)) }}
+
 {{
     fivetran_utils.union_connections(
         connection_dictionary='github_sources',

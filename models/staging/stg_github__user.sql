@@ -1,3 +1,5 @@
+{{ config(enabled=var('ctxt__using_github', true)) }}
+
 with github_user as (
 
     select *

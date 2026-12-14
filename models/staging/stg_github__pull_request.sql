@@ -1,3 +1,5 @@
+{{ config(enabled=var('ctxt__using_github', true)) }}
+
 with pull_request as (
 
     select *

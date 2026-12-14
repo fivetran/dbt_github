@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__using_issue_assignee', True)) }}
+{{ config(enabled=var('ctxt__using_github', true) and var('github__using_issue_assignee', True)) }}
 
 with issue_assignee as (
 
