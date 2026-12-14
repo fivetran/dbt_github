@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__run_non_context_models', true)) }}
+{{ config(enabled=var('ctxt__using_github', true) and var('ctxt__github_run_all_models', true)) }}
 
 with issue_joined as (
     select *

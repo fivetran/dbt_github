@@ -1,4 +1,4 @@
-{{ config(enabled=var('github__run_non_context_models', true) and var('github__using_repo_team', True)) }}
+{{ config(enabled=var('ctxt__using_github', true) and var('ctxt__github_run_all_models', true) and var('github__using_repo_team', True)) }}
 
 with repository as (
     select *
